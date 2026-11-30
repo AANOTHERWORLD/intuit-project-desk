@@ -4369,7 +4369,7 @@
       "discipline": "Architect",
       "received": "2026-11-23",
       "due": "2026-11-05",
-      "sourceDate": "2026-11-30T14:30:09.000Z",
+      "sourceDate": "2026-11-30T16:07:57.000Z",
       "owner": "",
       "consultant": "",
       "priority": "Medium",
@@ -4753,5 +4753,5 @@
       "pdfStatus": "New Box links verified; full attachment inventory pending"
     }
   ],
-  "snapshotUpdatedAt": "2026-11-30T18:30:45.100Z"
+  "snapshotUpdatedAt": "2026-11-30T19:30:48.297Z"
 }
