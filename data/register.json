@@ -4368,13 +4368,13 @@
       "question": "Toilet accessories submittal for review and approval",
       "discipline": "Architect",
       "received": "2026-11-23",
-      "due": "2026-11-05",
-      "sourceDate": "2026-11-30T16:07:57.000Z",
+      "due": "2026-11-30",
+      "sourceDate": "2026-11-30T21:03:28.000Z",
       "owner": "",
       "consultant": "",
       "priority": "Medium",
       "status": "Closed",
-      "completionMethod": "Smartsheet closed/approved",
+      "completionMethod": "Smartsheet notification; awaiting full reconciliation",
       "detectedAt": "2026-11-25T14:08:39.000Z",
       "triagedAt": "",
       "importedBaseline": false,
@@ -4753,5 +4753,5 @@
       "pdfStatus": "New Box links verified; full attachment inventory pending"
     }
   ],
-  "snapshotUpdatedAt": "2026-11-30T23:30:48.331Z"
+  "snapshotUpdatedAt": "2026-12-01T00:30:49.631Z"
 }
