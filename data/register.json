@@ -3315,16 +3315,16 @@
       "discipline": "Architect",
       "received": "2026-11-30",
       "due": "2026-12-02",
-      "sourceDate": "2026-12-01T14:14:57.000Z",
+      "sourceDate": "2026-12-02T00:15:36.000Z",
       "owner": "",
       "consultant": "",
       "priority": "High",
-      "status": "To assign",
-      "completionMethod": "",
+      "status": "Closed",
+      "completionMethod": "Smartsheet notification; awaiting full reconciliation",
       "detectedAt": "2026-12-01T14:14:57.000Z",
       "triagedAt": "",
       "importedBaseline": false,
-      "nextAction": "Assign a reviewer and record the next action.",
+      "nextAction": "",
       "pdfTotal": 0,
       "pdfFiled": 0,
       "pdfStatus": "Register reconciled; attachment history retained from verified Box links"
@@ -4849,5 +4849,5 @@
       "pdfStatus": "New Box links verified; full attachment inventory pending"
     }
   ],
-  "snapshotUpdatedAt": "2026-12-02T02:30:43.061Z"
+  "snapshotUpdatedAt": "2026-12-02T03:30:44.043Z"
 }
