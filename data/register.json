@@ -8,7 +8,7 @@
   "filing": {
     "connected": true,
     "backfillPending": true,
-    "failedThisRun": 11
+    "failedThisRun": 0
   },
   "items": [
     {
@@ -4945,5 +4945,5 @@
       "pdfStatus": "New Box links verified; full attachment inventory pending"
     }
   ],
-  "snapshotUpdatedAt": "2026-12-03T21:45:43.865Z"
+  "snapshotUpdatedAt": "2026-12-03T22:46:01.054Z"
 }
