@@ -3363,16 +3363,16 @@
       "discipline": "Architect",
       "received": "2026-12-01",
       "due": "2026-12-02",
-      "sourceDate": "2026-12-03T14:12:31.000Z",
+      "sourceDate": "2026-12-03T19:28:56.000Z",
       "owner": "",
       "consultant": "",
       "priority": "High",
-      "status": "To assign",
-      "completionMethod": "",
+      "status": "Closed",
+      "completionMethod": "Smartsheet notification; awaiting full reconciliation",
       "detectedAt": "2026-12-01T14:14:57.000Z",
       "triagedAt": "",
       "importedBaseline": false,
-      "nextAction": "Assign a reviewer and record the next action.",
+      "nextAction": "",
       "pdfTotal": 0,
       "pdfFiled": 0,
       "pdfStatus": "Register reconciled; attachment history retained from verified Box links"
@@ -4906,12 +4906,12 @@
       "discipline": "Architect\nIntuit Design",
       "received": "2026-11-13",
       "due": "2026-11-18",
-      "sourceDate": "2026-12-03T14:12:31.000Z",
+      "sourceDate": "2026-12-03T19:40:50.000Z",
       "owner": "",
       "consultant": "",
       "priority": "Medium",
-      "status": "Returned to GC",
-      "completionMethod": "Smartsheet response date",
+      "status": "Closed",
+      "completionMethod": "Smartsheet notification; awaiting full reconciliation",
       "detectedAt": "2026-11-18T20:13:55.000Z",
       "triagedAt": "",
       "importedBaseline": false,
@@ -4945,5 +4945,5 @@
       "pdfStatus": "New Box links verified; full attachment inventory pending"
     }
   ],
-  "snapshotUpdatedAt": "2026-12-03T22:46:01.054Z"
+  "snapshotUpdatedAt": "2026-12-03T23:45:44.766Z"
 }
