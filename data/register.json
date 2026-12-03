@@ -3171,12 +3171,12 @@
       "discipline": "Architect",
       "received": "2026-11-20",
       "due": "2026-11-25",
-      "sourceDate": "2026-12-03T14:12:31.000Z",
+      "sourceDate": "2026-12-03T18:27:52.000Z",
       "owner": "",
       "consultant": "",
       "priority": "Medium",
       "status": "Closed",
-      "completionMethod": "Smartsheet closed/approved",
+      "completionMethod": "Smartsheet notification; awaiting full reconciliation",
       "detectedAt": "2026-11-25T14:08:39.000Z",
       "triagedAt": "",
       "importedBaseline": false,
@@ -4537,16 +4537,16 @@
       "discipline": "Architect",
       "received": "2026-12-02",
       "due": "2026-12-02",
-      "sourceDate": "2026-12-03T14:12:31.000Z",
+      "sourceDate": "2026-12-03T18:25:16.000Z",
       "owner": "",
       "consultant": "",
       "priority": "Medium",
-      "status": "To assign",
-      "completionMethod": "",
+      "status": "Closed",
+      "completionMethod": "Smartsheet notification; awaiting full reconciliation",
       "detectedAt": "2026-12-03T14:12:31.000Z",
       "triagedAt": "",
       "importedBaseline": false,
-      "nextAction": "Assign a reviewer and record the next action.",
+      "nextAction": "",
       "pdfTotal": 0,
       "pdfFiled": 0,
       "pdfStatus": "Register reconciled; attachment history retained from verified Box links"
@@ -4945,5 +4945,5 @@
       "pdfStatus": "New Box links verified; full attachment inventory pending"
     }
   ],
-  "snapshotUpdatedAt": "2026-12-03T20:45:48.654Z"
+  "snapshotUpdatedAt": "2026-12-03T21:45:43.865Z"
 }
