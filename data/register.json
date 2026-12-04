@@ -3435,16 +3435,16 @@
       "discipline": "Engineer",
       "received": "2026-12-02",
       "due": "2026-12-04",
-      "sourceDate": "2026-12-03T14:12:31.000Z",
+      "sourceDate": "2026-12-03T22:07:52.000Z",
       "owner": "",
       "consultant": "",
       "priority": "High",
-      "status": "To assign",
-      "completionMethod": "",
+      "status": "Closed",
+      "completionMethod": "Smartsheet notification; awaiting full reconciliation",
       "detectedAt": "2026-12-03T14:12:31.000Z",
       "triagedAt": "",
       "importedBaseline": false,
-      "nextAction": "Assign a reviewer and record the next action.",
+      "nextAction": "",
       "pdfTotal": 0,
       "pdfFiled": 0,
       "pdfStatus": "Register reconciled; attachment history retained from verified Box links"
@@ -4945,5 +4945,5 @@
       "pdfStatus": "New Box links verified; full attachment inventory pending"
     }
   ],
-  "snapshotUpdatedAt": "2026-12-04T00:45:43.451Z"
+  "snapshotUpdatedAt": "2026-12-04T01:45:45.125Z"
 }
