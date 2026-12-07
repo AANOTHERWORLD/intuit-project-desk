@@ -2643,7 +2643,7 @@
     },
     {
       "status": "Closed",
-      "completionMethod": "Smartsheet closed/approved",
+      "completionMethod": "Smartsheet notification; awaiting full reconciliation",
       "forwardedAt": "",
       "consultantRespondedAt": "",
       "id": "item-6b8f9eab4ed48fd706765f32",
@@ -2659,7 +2659,7 @@
       "owner": "",
       "consultant": "",
       "nextAction": "",
-      "sourceDate": "2026-12-07T14:25:38.000Z",
+      "sourceDate": "2026-12-07T19:48:00.000Z",
       "detectedAt": "2026-10-29T01:14:53.262Z",
       "triagedAt": "",
       "importedBaseline": true,
@@ -5113,5 +5113,5 @@
       "pdfStatus": "Register reconciled; attachment history retained from verified Box links"
     }
   ],
-  "snapshotUpdatedAt": "2026-12-07T22:00:43.216Z"
+  "snapshotUpdatedAt": "2026-12-07T23:00:45.710Z"
 }
