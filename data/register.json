@@ -5126,15 +5126,17 @@
       "owner": "",
       "consultant": "",
       "priority": "Medium",
-      "status": "To assign",
-      "completionMethod": "",
+      "status": "Closed",
+      "completionMethod": "Manual override",
       "detectedAt": "2026-12-04T14:25:45.000Z",
       "triagedAt": "",
       "importedBaseline": false,
-      "nextAction": "Assign a reviewer and record the next action.",
+      "nextAction": "",
       "pdfTotal": 0,
       "pdfFiled": 0,
-      "pdfStatus": "Register reconciled; attachment history retained from verified Box links"
+      "pdfStatus": "Register reconciled; attachment history retained from verified Box links",
+      "manualComplete": true,
+      "completedAt": "2026-12-08T17:56:28.607Z"
     },
     {
       "id": "item-18b44bfcc6ed11d819f19a64",
@@ -5161,5 +5163,5 @@
       "pdfStatus": "Register reconciled; attachment history retained from verified Box links"
     }
   ],
-  "snapshotUpdatedAt": "2026-12-08T17:00:44.663Z"
+  "snapshotUpdatedAt": "2026-12-08T18:00:51.165Z"
 }
