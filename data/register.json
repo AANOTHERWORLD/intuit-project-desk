@@ -5146,7 +5146,7 @@
       "discipline": "Architect",
       "received": "2026-12-03",
       "due": "2026-12-07",
-      "sourceDate": "2026-12-09T14:10:39.000Z",
+      "sourceDate": "2026-12-09T15:18:20.000Z",
       "owner": "",
       "consultant": "",
       "priority": "Medium",
@@ -5172,12 +5172,12 @@
       "discipline": "Architect\nIntuit Design",
       "received": "2026-12-04",
       "due": "2026-12-09",
-      "sourceDate": "2026-12-09T14:10:39.000Z",
+      "sourceDate": "2026-12-09T15:18:20.000Z",
       "owner": "",
       "consultant": "",
       "priority": "Medium",
-      "status": "Returned to GC",
-      "completionMethod": "Smartsheet response date",
+      "status": "Closed",
+      "completionMethod": "Smartsheet notification; awaiting full reconciliation",
       "detectedAt": "2026-12-05T14:12:03.000Z",
       "triagedAt": "",
       "importedBaseline": false,
@@ -5187,5 +5187,5 @@
       "pdfStatus": "Register reconciled; attachment history retained from verified Box links"
     }
   ],
-  "snapshotUpdatedAt": "2026-12-09T18:00:43.219Z"
+  "snapshotUpdatedAt": "2026-12-09T19:00:43.649Z"
 }
