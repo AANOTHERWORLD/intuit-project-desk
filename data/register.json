@@ -3555,7 +3555,7 @@
       "discipline": "Architect",
       "received": "2026-12-14",
       "due": "2026-12-17",
-      "sourceDate": "2026-12-16T14:22:25.000Z",
+      "sourceDate": "2026-12-16T18:48:40.000Z",
       "owner": "",
       "consultant": "",
       "priority": "High",
@@ -3627,16 +3627,16 @@
       "discipline": "Architect",
       "received": "2026-12-15",
       "due": "2026-12-17",
-      "sourceDate": "2026-12-16T14:22:25.000Z",
+      "sourceDate": "2026-12-16T19:09:29.000Z",
       "owner": "",
       "consultant": "",
       "priority": "High",
-      "status": "To assign",
-      "completionMethod": "",
+      "status": "Closed",
+      "completionMethod": "Smartsheet notification; awaiting full reconciliation",
       "detectedAt": "2026-12-16T14:22:25.000Z",
       "triagedAt": "",
       "importedBaseline": false,
-      "nextAction": "Assign a reviewer and record the next action.",
+      "nextAction": "",
       "pdfTotal": 0,
       "pdfFiled": 0,
       "pdfStatus": "Register reconciled; attachment history retained from verified Box links"
@@ -3651,7 +3651,7 @@
       "discipline": "Architect",
       "received": "2026-12-15",
       "due": "2026-12-17",
-      "sourceDate": "2026-12-16T14:22:25.000Z",
+      "sourceDate": "2026-12-16T18:56:14.000Z",
       "owner": "",
       "consultant": "",
       "priority": "High",
@@ -5499,5 +5499,5 @@
       "pdfStatus": "Register reconciled; attachment history retained from verified Box links"
     }
   ],
-  "snapshotUpdatedAt": "2026-12-16T22:30:49.657Z"
+  "snapshotUpdatedAt": "2026-12-16T23:30:52.158Z"
 }
