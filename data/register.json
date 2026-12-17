@@ -3459,12 +3459,12 @@
       "discipline": "Engineer",
       "received": "2026-12-04",
       "due": "2026-12-08",
-      "sourceDate": "2026-12-16T14:22:25.000Z",
+      "sourceDate": "2026-12-17T03:22:02.000Z",
       "owner": "",
       "consultant": "",
       "priority": "High",
-      "status": "Returned to GC",
-      "completionMethod": "Smartsheet response date",
+      "status": "Closed",
+      "completionMethod": "Smartsheet notification; awaiting full reconciliation",
       "detectedAt": "2026-12-05T14:12:04.000Z",
       "triagedAt": "",
       "importedBaseline": false,
@@ -5499,5 +5499,5 @@
       "pdfStatus": "Register reconciled; attachment history retained from verified Box links"
     }
   ],
-  "snapshotUpdatedAt": "2026-12-17T06:30:49.831Z"
+  "snapshotUpdatedAt": "2026-12-17T07:30:48.834Z"
 }
